@@ -134,7 +134,7 @@ func main() {
 	}))
 
 	composition.Analyzer.GetAnalyzer().Flags.BoolFunc("V", "print version and exit", func(s string) error {
-		fmt.Println(version.Current)
+		fmt.Println(version.GetCurrent())
 		os.Exit(0)
 		return nil
 	})
